@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14 ~/Documents/量化策略/debug_data.py)",
+      "Bash(scutil --proxy)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14 -c ' *)"
+    ]
+  }
+}
